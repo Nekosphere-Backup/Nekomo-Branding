@@ -14,3 +14,7 @@ Organizes approved Nekomo logos, icons, banners, promotional graphics, and visua
 - [Contributing assets](CONTRIBUTING.md)
 
 Only assets explicitly approved by Nekomo maintainers should be treated as official. Drafts and experiments must be labeled clearly. This is a brand resource repository, not an app download repository.
+
+---
+
+*This project is developed and maintained by [Nekosphere](https://github.com/Nekomo-App) — founded, developed, and led by [N3K0](https://github.com/MarshMeadow).*
