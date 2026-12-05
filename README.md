@@ -1,3 +1,7 @@
+> **Mirror backup of [Nekomo-App/Nekomo-Branding](https://github.com/Nekomo-App/Nekomo-Branding)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Nekomo Branding
 
 Official brand asset and identity reference repository for the Nekomo project.
